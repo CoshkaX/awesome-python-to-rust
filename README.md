@@ -12,6 +12,7 @@ Only established, actively maintained projects are listed. See [CONTRIBUTING.md]
 - [Verify and benchmark the port](#verify-and-benchmark-the-port)
 - [Learn from real projects](#learn-from-real-projects)
 - [Guides](#guides)
+- [Articles](#articles)
 
 ## Find what to port
 
@@ -57,6 +58,10 @@ Widely used Python packages whose core is written in Rust. Their source shows ho
 - [maturin User Guide](https://www.maturin.rs) - Official guide to building, testing and publishing Rust-based Python packages.
 - [PyO3 User Guide](https://pyo3.rs) - Official guide to writing Python extensions in Rust, from first module to performance and FFI details.
 - [The Rust Programming Language](https://doc.rust-lang.org/book/) - The official book for learning Rust.
+
+## Articles
+
+- [Making Python 100x faster with less than 100 lines of Rust](https://ohadravid.github.io/posts/2023-03-rusty-python/) - Walkthrough of profiling a slow NumPy-based function and porting it to Rust with PyO3.
 
 ## Contributing
 
