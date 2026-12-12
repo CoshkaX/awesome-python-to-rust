@@ -2,7 +2,7 @@
 
 > Tools and resources for moving performance-critical Python code to Rust: finding what to port, building the extension, passing data across the boundary, and proving the port is correct and faster.
 
-Only established, actively maintained projects are listed. See [CONTRIBUTING.md](CONTRIBUTING.md) for the criteria.
+Only established, actively maintained projects are listed.
 
 ## Contents
 
@@ -40,7 +40,7 @@ Measure before rewriting: most programs spend their time in a few functions.
 
 - [Hypothesis](https://github.com/HypothesisWorks/hypothesis) - Property-based testing library; useful for comparing a port against the original on generated inputs.
 - [pyperf](https://github.com/psf/pyperf) - Python Software Foundation toolkit for writing and running reliable benchmarks.
-- [pytest-benchmark](https://github.com/ionelmc/pytest-benchmark) - pytest fixture for benchmarking code and comparing runs.
+- [pytest-benchmark](https://github.com/ionelmc/pytest-benchmark) - Fixture for pytest that benchmarks code and compares runs.
 - [rustparity](https://github.com/CoshkaX/rustparity) - Checks that a Rust (PyO3) port returns the same results as its Python reference on generated inputs, and measures the speedup across input sizes.
 
 ## Learn from real projects
@@ -66,9 +66,3 @@ Widely used Python packages whose core is written in Rust. Their source shows ho
 ## Contributing
 
 Suggestions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first.
-
-## License
-
-[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
-
-To the extent possible under law, the contributors have waived all copyright and related rights to this list.
